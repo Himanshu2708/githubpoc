@@ -2,7 +2,7 @@
 resources:
   pipelines:
   - pipeline: eshoponweb-ci
-    source: eshoponweb-ci
+    source: devops-poc
     trigger:
       branches:
         include:
