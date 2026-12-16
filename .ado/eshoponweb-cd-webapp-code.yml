@@ -3,7 +3,10 @@ resources:
   pipelines:
   - pipeline: eshoponweb-ci
     source: eshoponweb-ci
-    trigger: true
+    trigger:
+      branches:
+        include:
+        - main
 
 # Change these values for your Azure subscription and resources.
 variables:
