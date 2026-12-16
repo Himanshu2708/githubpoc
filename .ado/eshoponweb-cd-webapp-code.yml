@@ -1,12 +1,4 @@
-# Start this pipeline when the CI pipeline finishes successfully.
-resources:
-  pipelines:
-  - pipeline: eshoponweb-ci
-    source: devops-poc
-    trigger:
-      branches:
-        include:
-        - main
+trigger: none
 
 # Change these values for your Azure subscription and resources.
 variables:
