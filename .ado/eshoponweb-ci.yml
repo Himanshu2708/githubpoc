@@ -4,7 +4,6 @@ trigger:
     include:
     - main
 
-resources:
 stages:
 - stage: Build
   displayName: Build .Net Core Solution
