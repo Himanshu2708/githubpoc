@@ -1,12 +1,10 @@
 #NAME THE PIPELINE SAME AS FILE (WITHOUT ".yml")
-# trigger:
-# - main
+trigger:
+  branches:
+    include:
+    - main
 
 resources:
-  repositories:
-    - repository: self
-      trigger: none
-
 stages:
 - stage: Build
   displayName: Build .Net Core Solution
