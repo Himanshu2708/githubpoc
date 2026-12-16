@@ -18,6 +18,7 @@ variables:
   devSubscriptionId: '3fa288ff-ec80-4f44-9e7b-506948739c82'
   devResourceGroup: 'eshoponwebrg-dev'
   devWebAppName: 'eshoponweb-dev'
+  devLocation: 'westus3'
 
   testServiceConnection: 'sc-eshoponweb-test'
   testSubscriptionId: '3fa288ff-ec80-4f44-9e7b-506948739c82'
@@ -49,10 +50,10 @@ stages:
         subscriptionId: '$(devSubscriptionId)'
         action: 'Create Or Update Resource Group'
         resourceGroupName: '$(devResourceGroup)'
-        location: '$(location)'
+        location: '$(devLocation)'
         templateLocation: 'Linked artifact'
         csmFile: '$(Pipeline.Workspace)/eshoponweb-ci/Bicep/webapp.bicep'
-        overrideParameters: '-webAppName $(devWebAppName) -location $(location)'
+        overrideParameters: '-webAppName $(devWebAppName) -location $(devLocation)'
         deploymentMode: 'Incremental'
 
     - task: AzureRmWebAppDeployment@4
